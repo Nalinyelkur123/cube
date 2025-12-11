@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTG Perfumes - Live your best life</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">GTG</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-home" href="#">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="shopDropdown" role="button" data-bs-toggle="dropdown">
+                            Shop
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">All Products</a></li>
+                            <li><a class="dropdown-item" href="#">New Arrivals</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Fragrances</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <i class="bi bi-search me-3 fs-5 nav-search-icon"></i>
+                    <button class="btn btn-dark-green btn-shop-now">Shop Now</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <div class="badge-award mb-3 animate-on-scroll fade-in-down">Awarded the best perfume in the world.</div>
+                    <h1 class="hero-title mb-4 animate-on-scroll fade-in-up stagger-1">Live your best life.</h1>
+                    <div class="hero-stats d-flex gap-4 mb-4 animate-on-scroll fade-in-up stagger-2">
+                        <div>
+                            <div class="stat-number" data-target="10" data-suffix="x">0x</div>
+                            <div class="stat-label">power</div>
+                        </div>
+                        <div>
+                            <div class="stat-number" data-target="9">0</div>
+                            <div class="stat-label">ingredients</div>
+                        </div>
+                        <div>
+                            <div class="stat-number" data-target="20" data-suffix="K+">0K+</div>
+                            <div class="stat-label">happy customers</div>
+                        </div>
+                    </div>
+                    <button class="btn btn-dark-green btn-lg btn-shop-now animate-on-scroll fade-in-up stagger-3">Shop Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Display Section -->
+    <section class="product-section py-5 animate-on-scroll">
+        <div class="container">
+            <div class="row">
+                <!-- Left Column - Product Gallery -->
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <div class="product-gallery animate-on-scroll slide-in-left">
+                        <div class="main-image-container mb-3">
+                            <div id="productCarousel" class="carousel slide" data-bs-ride="false">
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                        <img src="Images/mainp.png" class="d-block w-100" alt="Product 1">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="Images/p-1.png" class="d-block w-100" alt="Product 2">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="Images/p-2.png" class="d-block w-100" alt="Product 3">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="Images/p-3.png" class="d-block w-100" alt="Product 4">
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                            <div class="carousel-indicators-custom">
+                                <span data-bs-target="#productCarousel" data-bs-slide-to="0" class="active"></span>
+                                <span data-bs-target="#productCarousel" data-bs-slide-to="1"></span>
+                                <span data-bs-target="#productCarousel" data-bs-slide-to="2"></span>
+                                <span data-bs-target="#productCarousel" data-bs-slide-to="3"></span>
+                            </div>
+                        </div>
+                        <div class="thumbnail-gallery">
+                            <div class="row g-2">
+                                <div class="col-3">
+                                    <img src="Images/mainp.png" class="img-fluid thumbnail-img active" alt="Thumbnail 1" data-bs-target="#productCarousel" data-bs-slide-to="0">
+                                </div>
+                                <div class="col-3">
+                                    <img src="Images/p-1.png" class="img-fluid thumbnail-img" alt="Thumbnail 2" data-bs-target="#productCarousel" data-bs-slide-to="1">
+                                </div>
+                                <div class="col-3">
+                                    <img src="Images/p-2.png" class="img-fluid thumbnail-img" alt="Thumbnail 3" data-bs-target="#productCarousel" data-bs-slide-to="2">
+                                </div>
+                                <div class="col-3">
+                                    <img src="Images/p-3.png" class="img-fluid thumbnail-img" alt="Thumbnail 4" data-bs-target="#productCarousel" data-bs-slide-to="3">
+                                </div>
+                                <div class="col-3">
+                                    <img src="Images/mainp.png" class="img-fluid thumbnail-img" alt="Thumbnail 5" data-bs-target="#productCarousel" data-bs-slide-to="0">
+                                </div>
+                                <div class="col-3">
+                                    <img src="Images/p-1.png" class="img-fluid thumbnail-img" alt="Thumbnail 6" data-bs-target="#productCarousel" data-bs-slide-to="1">
+                                </div>
+                                <div class="col-3">
+                                    <img src="Images/p-2.png" class="img-fluid thumbnail-img" alt="Thumbnail 7" data-bs-target="#productCarousel" data-bs-slide-to="2">
+                                </div>
+                                <div class="col-3">
+                                    <img src="Images/p-3.png" class="img-fluid thumbnail-img" alt="Thumbnail 8" data-bs-target="#productCarousel" data-bs-slide-to="3">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column - Product Details -->
+                <div class="col-lg-6">
+                    <h2 class="product-title animate-on-scroll fade-in">GTG Perfumes</h2>
+                    <div class="product-rating animate-on-scroll fade-in stagger-1">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-text">4.7 (999+ reviews)</span>
+                    </div>
+                    <p class="product-description animate-on-scroll fade-in stagger-2">
+                        Experience the timeless allure backed by modern artistry, captured in every bottle of our fragrance. Crafted for those who seek to elevate their essence with purpose and sophistication.
+                    </p>
+                    
+                    <!-- Main Content Box -->
+                    <div class="main-content-box animate-on-scroll scale-in stagger-3">
+                        <div class="badge-popular-header">
+                            <div class="badge-popular-text">Most Popular</div>
+                        </div>
+                        <div class="main-content-box-inner">
+                        <!-- Subscription Options -->
+                        <div class="subscription-options">
+                            <div class="subscription-card active" id="singleSubCard">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="subscription" id="singleSub" checked>
+                                    <label class="form-check-label w-100" for="singleSub">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <span>Single Subscription</span>
+                                            <div>
+                                                <span class="text-decoration-line-through text-muted me-2">$146</span>
+                                                <span class="fw-bold">$99.99</span>
+                                            </div>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="subscription-card" id="doubleSubCard" style="display: none;">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="subscription" id="doubleSub">
+                                    <label class="form-check-label w-100" for="doubleSub">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <span>Double Subscription</span>
+                                            <div>
+                                                <span class="fw-bold">$169.99</span>
+                                                <span class="text-decoration-line-through text-muted ms-2">$146</span>
+                                            </div>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Single Fragrance Selection -->
+                        <div id="singleFragranceSelection" class="fragrance-selection">
+                            <label class="form-label fw-bold d-block">Choose a Fragrance</label>
+                            <div class="fragrance-options d-flex gap-3">
+                                <div class="fragrance-option-card animate-on-scroll fade-in stagger-1">
+                                    <div class="fragrance-radio-wrapper">
+                                        <input class="form-check-input" type="radio" name="fragrance" id="original" checked>
+                                        <label class="form-check-label" for="original">Original</label>
+                                    </div>
+                                    <div class="fragrance-badge-wrapper">
+                                        <span class="badge-best-seller">BEST-SELLER</span>
+                                    </div>
+                                    <div class="fragrance-image-wrapper">
+                                        <img src="Images/Original.png" class="fragrance-image" alt="Original">
+                                    </div>
+                                </div>
+                                <div class="fragrance-option-card animate-on-scroll fade-in stagger-2">
+                                    <div class="fragrance-radio-wrapper">
+                                        <input class="form-check-input" type="radio" name="fragrance" id="lily">
+                                        <label class="form-check-label" for="lily">Lily</label>
+                                    </div>
+                                    <div class="fragrance-badge-wrapper">
+                                        <span></span>
+                                    </div>
+                                    <div class="fragrance-image-wrapper">
+                                        <img src="Images/lily.png" class="fragrance-image" alt="Lily">
+                                    </div>
+                                </div>
+                                <div class="fragrance-option-card animate-on-scroll fade-in stagger-3">
+                                    <div class="fragrance-radio-wrapper">
+                                        <input class="form-check-input" type="radio" name="fragrance" id="rose">
+                                        <label class="form-check-label" for="rose">Rose</label>
+                                    </div>
+                                    <div class="fragrance-badge-wrapper">
+                                        <span></span>
+                                    </div>
+                                    <div class="fragrance-image-wrapper">
+                                        <img src="Images/rose.png" class="fragrance-image" alt="Rose">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Double Fragrance Selections -->
+                        <div id="doubleFragranceSelections" class="double-fragrance-selections">
+                            <!-- Fragrance Selection 1 -->
+                            <div class="fragrance-selection mb-3">
+                                <label class="form-label fw-bold d-block">Choose Fragrance 1</label>
+                                <div class="fragrance-options d-flex gap-3">
+                                    <div class="fragrance-option-card animate-on-scroll fade-in stagger-1">
+                                        <div class="fragrance-radio-wrapper">
+                                            <input class="form-check-input" type="radio" name="fragrance1" id="original1" checked>
+                                            <label class="form-check-label" for="original1">Original</label>
+                                        </div>
+                                        <div class="fragrance-badge-wrapper">
+                                            <span class="badge-best-seller">BEST-SELLER</span>
+                                        </div>
+                                        <div class="fragrance-image-wrapper">
+                                            <img src="Images/Original.png" class="fragrance-image" alt="Original">
+                                        </div>
+                                    </div>
+                                    <div class="fragrance-option-card animate-on-scroll fade-in stagger-2">
+                                        <div class="fragrance-radio-wrapper">
+                                            <input class="form-check-input" type="radio" name="fragrance1" id="lily1">
+                                            <label class="form-check-label" for="lily1">Lily</label>
+                                        </div>
+                                        <div class="fragrance-badge-wrapper">
+                                            <span></span>
+                                        </div>
+                                        <div class="fragrance-image-wrapper">
+                                            <img src="Images/lily.png" class="fragrance-image" alt="Lily">
+                                        </div>
+                                    </div>
+                                    <div class="fragrance-option-card animate-on-scroll fade-in stagger-3">
+                                        <div class="fragrance-radio-wrapper">
+                                            <input class="form-check-input" type="radio" name="fragrance1" id="rose1">
+                                            <label class="form-check-label" for="rose1">Rose</label>
+                                        </div>
+                                        <div class="fragrance-badge-wrapper">
+                                            <span></span>
+                                        </div>
+                                        <div class="fragrance-image-wrapper">
+                                            <img src="Images/rose.png" class="fragrance-image" alt="Rose">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Fragrance Selection 2 -->
+                            <div class="fragrance-selection">
+                                <label class="form-label fw-bold d-block">Choose Fragrance 2</label>
+                                <div class="fragrance-options d-flex gap-3">
+                                    <div class="fragrance-option-card animate-on-scroll fade-in stagger-1">
+                                        <div class="fragrance-radio-wrapper">
+                                            <input class="form-check-input" type="radio" name="fragrance2" id="original2" checked>
+                                            <label class="form-check-label" for="original2">Original</label>
+                                        </div>
+                                        <div class="fragrance-badge-wrapper">
+                                            <span class="badge-best-seller">BEST-SELLER</span>
+                                        </div>
+                                        <div class="fragrance-image-wrapper">
+                                            <img src="Images/Original.png" class="fragrance-image" alt="Original">
+                                        </div>
+                                    </div>
+                                    <div class="fragrance-option-card animate-on-scroll fade-in stagger-2">
+                                        <div class="fragrance-radio-wrapper">
+                                            <input class="form-check-input" type="radio" name="fragrance2" id="lily2">
+                                            <label class="form-check-label" for="lily2">Lily</label>
+                                        </div>
+                                        <div class="fragrance-badge-wrapper">
+                                            <span></span>
+                                        </div>
+                                        <div class="fragrance-image-wrapper">
+                                            <img src="Images/lily.png" class="fragrance-image" alt="Lily">
+                                        </div>
+                                    </div>
+                                    <div class="fragrance-option-card animate-on-scroll fade-in stagger-3">
+                                        <div class="fragrance-radio-wrapper">
+                                            <input class="form-check-input" type="radio" name="fragrance2" id="rose2">
+                                            <label class="form-check-label" for="rose2">Rose</label>
+                                        </div>
+                                        <div class="fragrance-badge-wrapper">
+                                            <span></span>
+                                        </div>
+                                        <div class="fragrance-image-wrapper">
+                                            <img src="Images/rose.png" class="fragrance-image" alt="Rose">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- What's Included -->
+                        <div class="whats-included">
+                            <label class="form-label fw-bold d-block">What's Included:</label>
+                            <div class="included-boxes d-flex gap-3">
+                                <div class="included-box animate-on-scroll fade-in stagger-1">
+                                    <div class="included-box-label">Every 30 Days</div>
+                                    <div class="included-box-image">
+                                        <img src="Images/Original.png" alt="Every 30 Days">
+                                    </div>
+                                </div>
+                                <div class="included-box animate-on-scroll fade-in stagger-2">
+                                    <div class="included-box-label">One Time <strong>(Free)</strong></div>
+                                    <div class="included-box-images d-flex gap-2 justify-content-center">
+                                        <img src="Images/Original.png" alt="Bottle 1">
+                                        <img src="Images/lily.png" alt="Bottle 2">
+                                        <img src="Images/rose.png" alt="Bottle 3">
+                                    </div>
+                                </div>
+                            </div>
+                            <ul class="included-list">
+                                <li>1 Bottle Shipped Monthly</li>
+                                <li><strong>Free</strong> Sampler For Original, Lily And Rose Fragrances</li>
+                                <li><strong>50% OFF</strong> Shipping</li>
+                                <li>Pause Or Cancel Anytime After 3 Months Minimum</li>
+                                <li>28 Day Money Back Guarantee*</li>
+                            </ul>
+                        </div>
+                        </div>
+                    </div>
+
+                    <!-- Subscription Selection Outside Box -->
+                    <div class="subscription-selection-outside mb-4">
+                        <div class="subscription-card-outside" id="singleSubOutsideCard" style="display: none;">
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="subscription-outside" id="singleSubOutside" checked>
+                                <label class="form-check-label w-100" for="singleSubOutside">
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span>Single Subscription</span>
+                                        <div>
+                                            <span class="text-decoration-line-through text-muted me-2">$146</span>
+                                            <span class="fw-bold">$99.99</span>
+                                        </div>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="subscription-card-outside" id="doubleSubOutsideCard">
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="subscription-outside" id="doubleSubOutside">
+                                <label class="form-check-label w-100" for="doubleSubOutside">
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span>Double Subscription</span>
+                                        <div>
+                                            <span class="fw-bold">$169.99</span>
+                                            <span class="text-decoration-line-through text-muted ms-2">$146</span>
+                                        </div>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-dark-green btn-lg w-100 btn-add-cart animate-on-scroll fade-in-up">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Collection and Lifestyle Section -->
+            <div class="row collection-section-spacing">
+                <div class="col-lg-6 animate-on-scroll slide-in-left">
+                    <h3 class="collection-title mb-4">Our Collection</h3>
+                    <div class="accordion" id="collectionAccordion">
+                        <div class="accordion-item animate-on-scroll fade-in stagger-1">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collection1">
+                                    Signature Scents
+                                </button>
+                            </h2>
+                            <div id="collection1" class="accordion-collapse collapse show" data-bs-parent="#collectionAccordion">
+                                <div class="accordion-body">
+                                    Discover our curated line of signature perfumes, designed to become your daily companion.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item animate-on-scroll fade-in stagger-2">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collection2">
+                                    Premium Fragrances
+                                </button>
+                            </h2>
+                            <div id="collection2" class="accordion-collapse collapse" data-bs-parent="#collectionAccordion">
+                                <div class="accordion-body">
+                                    Explore our premium collection of fragrances crafted with the finest ingredients. Each scent tells a unique story and creates lasting memories.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item animate-on-scroll fade-in stagger-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collection3">
+                                    Luxury Collection
+                                </button>
+                            </h2>
+                            <div id="collection3" class="accordion-collapse collapse" data-bs-parent="#collectionAccordion">
+                                <div class="accordion-body">
+                                    Experience luxury in every drop with our exclusive signature scents. Perfect for those who appreciate sophistication and elegance.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item animate-on-scroll fade-in stagger-4">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collection4">
+                                    Timeless Classics
+                                </button>
+                            </h2>
+                            <div id="collection4" class="accordion-collapse collapse" data-bs-parent="#collectionAccordion">
+                                <div class="accordion-body">
+                                    Indulge in our handpicked selection of timeless fragrances. Each bottle represents artistry, passion, and the pursuit of perfection.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 animate-on-scroll slide-in-right">
+                    <div class="lifestyle-image">
+                        <img src="Images/Lifestyle.png" class="img-fluid" alt="Lifestyle">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Bar -->
+    <section class="stats-bar bg-dark-green py-5 animate-on-scroll">
+        <div class="container">
+            <div class="row text-center text-white">
+                <div class="col-md-3 mb-3 mb-md-0">
+                    <div class="stat-percentage" data-target="84" data-suffix="%">0%</div>
+                    <p class="stat-text">Customer Satisfaction Rate</p>
+                </div>
+                <div class="col-md-3 mb-3 mb-md-0">
+                    <div class="stat-percentage" data-target="78" data-suffix="%">0%</div>
+                    <p class="stat-text">Repeat Purchase Rate</p>
+                </div>
+                <div class="col-md-3 mb-3 mb-md-0">
+                    <div class="stat-percentage" data-target="89" data-suffix="%">0%</div>
+                    <p class="stat-text">Product Quality Rating</p>
+                </div>
+                <div class="col-md-3">
+                    <div class="stat-percentage" data-target="90" data-suffix="%">0%</div>
+                    <p class="stat-text">Would Recommend to Friends</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Table Section -->
+    <section class="comparison-section py-5 animate-on-scroll">
+        <div class="container">
+            <h2 class="text-center mb-5 animate-on-scroll fade-in-down">Why GTG is the #1 Choice</h2>
+            <div class="table-responsive">
+                <table class="table comparison-table">
+                    <thead>
+                        <tr class="animate-on-scroll fade-in-down">
+                            <th>Qualities</th>
+                            <th class="text-center gtg-column">
+                                <div class="product-image-box">
+                                    <img src="Images/Original.png" alt="GTG" class="product-image">
+                                </div>
+                                <div class="brand-icon">GTG</div>
+                            </th>
+                            <th class="text-center">
+                                <div class="product-image-box">
+                                    <img src="Images/p-1.png" alt="Arose" class="product-image">
+                                </div>
+                                <div class="brand-icon">Arose</div>
+                            </th>
+                            <th class="text-center">
+                                <div class="product-image-box">
+                                    <img src="Images/p-2.png" alt="Bella" class="product-image">
+                                </div>
+                                <div class="brand-icon">Bella</div>
+                            </th>
+                            <th class="text-center">
+                                <div class="product-image-box">
+                                    <img src="Images/p-3.png" alt="Daisies" class="product-image">
+                                </div>
+                                <div class="brand-icon">Daisies</div>
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="animate-on-scroll fade-in stagger-1">
+                            <td>Potency Concentration</td>
+                            <td class="text-center gtg-column">10x</td>
+                            <td class="text-center">1x</td>
+                            <td class="text-center">1x</td>
+                            <td class="text-center">10x</td>
+                        </tr>
+                        <tr class="animate-on-scroll fade-in stagger-2">
+                            <td>Longevity</td>
+                            <td class="text-center gtg-column"><i class="bi bi-check-circle-fill text-success"></i></td>
+                            <td class="text-center"><i class="bi bi-x-circle-fill text-danger"></i></td>
+                            <td class="text-center"><i class="bi bi-x-circle-fill text-danger"></i></td>
+                            <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                        </tr>
+                        <tr class="animate-on-scroll fade-in stagger-3">
+                            <td>Sillage</td>
+                            <td class="text-center gtg-column"><i class="bi bi-check-circle-fill text-success"></i></td>
+                            <td class="text-center"><i class="bi bi-x-circle-fill text-danger"></i></td>
+                            <td class="text-center"><i class="bi bi-x-circle-fill text-danger"></i></td>
+                            <td class="text-center"><i class="bi bi-x-circle-fill text-danger"></i></td>
+                        </tr>
+                        <tr class="animate-on-scroll fade-in stagger-4">
+                            <td>Bottle Design Score</td>
+                            <td class="text-center gtg-column">9</td>
+                            <td class="text-center">5</td>
+                            <td class="text-center">6</td>
+                            <td class="text-center">2</td>
+                        </tr>
+                        <tr class="animate-on-scroll fade-in stagger-5">
+                            <td>Blend and Harmony</td>
+                            <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                            <td class="text-center"><i class="bi bi-x-circle-fill text-danger"></i></td>
+                            <td class="text-center"><i class="bi bi-x-circle-fill text-danger"></i></td>
+                            <td class="text-center"><i class="bi bi-x-circle-fill text-danger"></i></td>
+                        </tr>
+                        <tr class="animate-on-scroll fade-in stagger-6">
+                            <td>Skin Compatibility</td>
+                            <td class="text-center gtg-column"><i class="bi bi-check-circle-fill text-success"></i></td>
+                            <td class="text-center"><i class="bi bi-x-circle-fill text-danger"></i></td>
+                            <td class="text-center"><i class="bi bi-x-circle-fill text-danger"></i></td>
+                            <td class="text-center"><i class="bi bi-x-circle-fill text-danger"></i></td>
+                        </tr>
+                        <tr class="animate-on-scroll fade-in stagger-1">
+                            <td>Scent Profile</td>
+                            <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                            <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                            <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                            <td class="text-center"><i class="bi bi-x-circle-fill text-danger"></i></td>
+                        </tr>
+                        <tr class="animate-on-scroll fade-in stagger-2">
+                            <td>Price vs. Quality</td>
+                            <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                            <td class="text-center"><i class="bi bi-x-circle-fill text-danger"></i></td>
+                            <td class="text-center"><i class="bi bi-x-circle-fill text-danger"></i></td>
+                            <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="text-center mt-4">
+                <button class="btn btn-dark-green btn-lg animate-on-scroll fade-in-up">Try it Risk-Free</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row footer-content">
+                <div class="col-lg-2 col-md-4 col-6 mb-4 mb-lg-0 animate-on-scroll fade-in stagger-1">
+                    <h5 class="footer-brand">GTG</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">Fragrances</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 mb-4 mb-lg-0 animate-on-scroll fade-in stagger-2">
+                    <ul class="footer-links footer-links-no-title">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4 col-12 mb-4 mb-lg-0 animate-on-scroll fade-in stagger-3">
+                    <ul class="footer-links footer-links-no-title">
+                        <li><a href="#"><i class="bi bi-facebook"></i> Facebook</a></li>
+                        <li><a href="#"><i class="bi bi-instagram"></i> Instagram</a></li>
+                        <li><a href="#"><i class="bi bi-twitter-x"></i> X</a></li>
+                        <li><a href="#"><i class="bi bi-twitter-x"></i> X</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-5 col-md-12 animate-on-scroll slide-in-right stagger-4">
+                    <div class="newsletter-section">
+                        <h5 class="newsletter-title">Join our newsletter to stay up to date on features and releases.</h5>
+                        <form class="newsletter-form">
+                            <div class="newsletter-input-group">
+                                <input type="email" class="newsletter-input" placeholder="Enter your email" required>
+                                <button class="btn btn-newsletter" type="submit">Subscribe</button>
+                            </div>
+                            <p class="newsletter-privacy">
+                                By subscribing you agree to with our <a href="#" class="privacy-link">Privacy Policy</a> and provide consent to receive updates from our company.
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
+
